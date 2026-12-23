@@ -1,0 +1,71 @@
+{
+  "name": "Live Sources · 网页直播",
+  "apiVersion": 2,
+  "sources": [
+    {
+      "key": "live_chaturbate",
+      "name": "Chaturbate",
+      "version": "0.1.0",
+      "minAppVersion": "0.18.0",
+      "type": "video",
+      "category": "live",
+      "language": "en",
+      "description": "官网网页播放 · 搜索完整房间名直达（不检查在线状态）",
+      "apiVersion": 2,
+      "file": "live_chaturbate.js",
+      "sha256": "df87c5d0e606d6ef75e76c79e2d501925320314e40d2749a982160e99ea4dc4e"
+    },
+    {
+      "key": "live_bongacams",
+      "name": "BongaCams",
+      "version": "0.1.0",
+      "minAppVersion": "0.18.0",
+      "type": "video",
+      "category": "live",
+      "language": "en",
+      "description": "官网网页播放 · 搜索完整房间名直达（不检查在线状态）",
+      "apiVersion": 2,
+      "file": "live_bongacams.js",
+      "sha256": "76a0ea3744fef3afbe338e304a1fe1736daa71b999ac3c1287218bd01a516ea8"
+    },
+    {
+      "key": "live_camsoda",
+      "name": "CamSoda",
+      "version": "0.1.0",
+      "minAppVersion": "0.18.0",
+      "type": "video",
+      "category": "live",
+      "language": "en",
+      "description": "官网网页播放 · 搜索完整房间名直达（不检查在线状态）",
+      "apiVersion": 2,
+      "file": "live_camsoda.js",
+      "sha256": "8d0334ee652f674eace91b2d4b15c7d5f71924d2df4d27778da5d32b63506162"
+    },
+    {
+      "key": "live_myfreecams",
+      "name": "MyFreeCams",
+      "version": "0.1.0",
+      "minAppVersion": "0.18.0",
+      "type": "video",
+      "category": "live",
+      "language": "en",
+      "description": "官网网页播放 · 搜索完整房间名直达（不检查在线状态）",
+      "apiVersion": 2,
+      "file": "live_myfreecams.js",
+      "sha256": "59ff7095463c8470b8c400f1141f3e0b46daef5b8f319a31710f11c76545b2f8"
+    },
+    {
+      "key": "live_streamate",
+      "name": "Streamate",
+      "version": "0.1.0",
+      "minAppVersion": "0.18.0",
+      "type": "video",
+      "category": "live",
+      "language": "en",
+      "description": "官网网页播放 · 搜索完整房间名直达（不检查在线状态）",
+      "apiVersion": 2,
+      "file": "live_streamate.js",
+      "sha256": "3aba1df1ab39484f1adbd14945f7d9310b5924069d3c239e72daf097883dec6d"
+    }
+  ]
+}
